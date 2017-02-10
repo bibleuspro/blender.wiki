@@ -9,6 +9,23 @@ poss non dev too
 add stretch to deb
 opencollada-dev
 
+
+
+//libllvm-3.4-ocaml-dev 
+libllvm3.4 libllvm3.4-dbg llvm-3.4 llvm-3.4-dev llvm-3.4-doc llvm-3.4-examples llvm-3.4-runtime llvm-3.4-tools
+
+
+Package '' is not installed, so not removed
+Package '' is not installed, so not removed
+Package '' is not installed, so not removed
+Package '' is not installed, so not removed
+Package '' is not installed, so not removed
+Package '' is not installed, so not removed
+Package '' is not installed, so not removed
+Package '' is not installed, so not removed
+Package '' is not installed, so not removed
+
+
 libllvm-ocaml-dev llvm-dev
 libllvm-3.4-ocaml-dev llvm-3.4-dev
 libllvm-3.5-ocaml-dev llvm-3.5-dev
