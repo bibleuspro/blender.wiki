@@ -7,3 +7,6 @@ Submodule 'source/tools' (https://git.blender.org/blender-dev-tools.git) registe
 
 edit build configuration with: /home/desktop/blender-git/build_linux_lite/CMakeCache.txt run make again to rebuild.
 blender installed, run from: /home/desktop/blender-git/build_linux_lite/bin/blender
+
+~/blender-git/blender$ /home/desktop/blender-git/build_linux_lite/bin/blender
+launches it
