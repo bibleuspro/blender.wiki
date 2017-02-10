@@ -10,3 +10,35 @@ blender installed, run from: /home/desktop/blender-git/build_linux_lite/bin/blen
 
 ~/blender-git/blender$ /home/desktop/blender-git/build_linux_lite/bin/blender
 launches it
+
+
+ python3.5-dev
+not found
+sudo apt-get update; sudo apt-get install git build-essential \
+ libfreetype6-dev \
+ libglew-dev \
+ libglu1-mesa-dev \
+ libjpeg-dev \
+ libpng12-dev \
+ libsndfile1-dev \
+ libx11-dev \
+ libxi-dev \
+ python3.5-dev \
+ libalut-dev \
+ libavcodec-dev \
+ libavdevice-dev \
+ libavformat-dev \
+ libavutil-dev \
+ libfftw3-dev \
+ libjack-dev \
+ libmp3lame-dev \
+ libopenal-dev \
+ libopenexr-dev \
+ libopenjpeg-dev \
+ libsdl1.2-dev \
+ libswscale-dev \
+ libtheora-dev \
+ libtiff5-dev \
+ libvorbis-dev \
+ libx264-dev \
+ libspnav-dev
