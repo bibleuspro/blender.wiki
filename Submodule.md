@@ -1,4 +1,7 @@
 https://rogerkeays.com/how-to-build-an-ios-toolchain-for-linux-debian-7
+sudo rm -r build_linux
+sudo rm -r build_linux_full
+
 ```
 # Submodule 'release/datafiles/locale' (https://git.blender.org/blender-translations.git) registered for path 'release/datafiles/locale'
 # Submodule 'release/scripts/addons' (https://git.blender.org/blender-addons.git) registered for path 'release/scripts/addons'
